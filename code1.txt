@@ -83,8 +83,8 @@ campaignTrail_temp.candidate_json = [
         "model": "campaign_trail.candidate",
         "pk": 17,
         "fields": {
-            "first_name": "Mitt",
-            "last_name": "Romney",
+            "first_name": "Steven",
+            "last_name": "Palazzo",
             "election": 3,
             "party": "Republican",
             "state": "obviously Mississippi ",
