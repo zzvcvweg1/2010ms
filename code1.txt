@@ -1,0 +1,781 @@
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 3,
+        "fields": {
+            "year": 2012,
+            "summary": "<p>Since a special election in 1989, Mississippi’s Gulf Coast has been safely represented by Gary Eugene Taylor, previously a member of the State Senate and the Coast Guard Reserve. Throughout his career, Taylor has built a reputation as a staunch Blue Dog Democrat, breaking with his party on many national issues, from NAFTA, healthcare, and spending to even endorsing John McCain in 2008. Never in the last 20 years has his district been anywhere close to being competitive.</p></p>Now, however, the winds have changed.</p></p>The country is swinging hard against the Washington Democrats and President Obama, and Republicans, including a State Representative, Steven Palazzo, are hoping to reclaim both chambers of Congress. Can Taylor survive this red wave year, or is the era of rural Democrats coming to an end?",
+            "image_url": "https://i.postimg.cc/jdzpvY5S/2016-carson-clinton-(1).jpg",
+            "winning_electoral_vote_number": 270,
+            "advisor_url": "https://thecampaigntrail.net/static/images/carville-rove.jpg",
+            "recommended_reading": "",
+            "has_visits": 0,
+            "no_electoral_majority_image": "https://thecampaigntrail.net/static/images/2012-no-majority.jpg",
+            "creator": "Dan Bryan",
+            "is_historical": true,
+            "display_year": "2010 - Fall Of Paradise",
+            "recommended_reading_enabled": false
+        }
+    }
+];
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 3,
+        "year": 2012,
+        "is_premium": 0,
+        "display_year": "2010 - Fall Of Paradise"
+    }
+];
+
+campaignTrail_temp.credits = "u/stanthefax";
+
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 3,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 25,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+];
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 16,
+        "fields": {
+            "first_name": "Gene",
+            "last_name": "Taylor",
+            "election": 3,
+            "party": "Democratic",
+            "state": "Illinois",
+            "priority": 1,
+            "description": "<p>Gary Eugene “Gene” Taylor has represented the Mississippi Gulf Coast for over 20 years now, and in that time, he has made a career out of not acting much like a Democrat. He opposes the stimulus. He opposes Obama’s healthcare proposal. He’s as comfortable with the NRA as he is uncomfortable with his party’s leadership.</p><p>But Taylor’s conservatism may not be enough this year. He is running for an eleventh term in a district that voted heavily for McCain, and Republicans have seized on his vote for Nancy Pelosi as Speaker. With a Republican wave building nationally, can twenty years of independence from his party and a Blue Dog record carry him through one more election? </p>",
+            "color_hex": "#1ac1dd",
+            "secondary_color_hex": "#e8f8fb",
+            "is_active": 1,
+            "image_url": "https://i.postimg.cc/mZnY8FMR/gene-taylor.jpg",
+            "electoral_victory_message": "<h3>Congratulations! You have won the 2012 election.</h3><p>In spite of a hard-fought challenge from Mitt Romney, you have held on to the Presidency.</p><p>On the political front, it appears that your health care legislation that was passed in early 2010 will survive and go into effect. While the economy has not yet recovered as strongly as you hoped and promised, you will now have four more years to leave a strong legacy to your Democratic successor.</p>",
+            "electoral_loss_message": "<h3>Sorry! You have lost the 2012 election.</h3><p>In spite of your spirited defense, Mitt Romney has won the Presidency. Nearly two centuries after the ill-fated campaign of Joseph Smith, Romney will become America's first Mormon president.</p><p>On the political front, it appears that Romney will make a push for more tax cuts to revive the economy. He will also try to repeal your health care law. If your defeat was narrow enough, you may be able to attempt a comeback in 2016.</p>",
+            "no_electoral_majority_message": "<h3>Sorry! You have lost in a squeaker.</h3><p>No candidate achieved a majority of the electoral votes, marking the first time this has happened since 1824. Unfortunately for you, the majority of U.S. states have Republican controlled congressional delegations, and they will cast their votes for Mitt Romney.</p><p>Given the incredibly close nature of the election, you can probably set your sights on a political comeback in 2016, if that is what you desire.</p>",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 17,
+        "fields": {
+            "first_name": "Mitt",
+            "last_name": "Romney",
+            "election": 3,
+            "party": "Republican",
+            "state": "obviously Mississippi ",
+            "priority": 2,
+            "description": "<p>Mitt Romney enters the 2012 campaign as the Republican challenger. He has a record of public service as the former Governor of Massachusetts and he also headed Bain Capital for many years. He is generally perceived as a pro-business moderate and a competent manager.</p><p>Due to Romney's evolving positions on health care and social issues over the years, some conservatives question his sincerity. His challenge is to win that faction without alienating mainstream voters.",
+            "color_hex": "#f73233",
+            "secondary_color_hex": "#feeaea",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/mitt-romney-2012.jpg",
+            "electoral_victory_message": "<h3>Congratulations! You have won the 2012 election.</h3><p>In spite of a hard-fought campaign from Barack Obama, you have won the Presidency. Nearly two centuries after the ill-fated campaign of Joseph Smith, you will become America's first Mormon president. Your next steps are to select a cabinet and  prepare a rousing inauguration speech. On the political front, you may have the support needed to overturn Obamacare. Or you could focus on tax cuts, or other policies entirely.</p>",
+            "electoral_loss_message": "<h3>Sorry! You have lost the 2012 election.</h3><p>In spite of your best efforts, Barack Obama has been reelected to a second term as President.</p><p>On the political front, it appears that Obamacare will survive and go into effect. While the economy has not recovered as strongly as Obama hoped and promised, he will now have four more years to leave a strong legacy to his Democratic successor. No doubt the Republicans will learn from your failure and come back stronger in 2016.</p>",
+            "no_electoral_majority_message": "<h3>Wow! You have won a true nail-biter.</h3><p>No candidate achieved a majority of the electoral votes, marking the first time this has happened since 1824. Fortunately for you, the majority of U.S. states have Republican controlled congressional delegations, and they will cast their votes for you accordingly.</p><p>The important thing is that you won. Go about implementing your agenda accordingly, and pay no attention to Democrats and pundits who call for 'compromise' and 'conciliation'.</p>",
+            "description_as_running_mate": null,
+            "candidate_score": 0.8,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 36,
+        "fields": {
+            "first_name": "Tim",
+            "last_name": "Hampton",
+            "election": 3,
+            "party": "Libertarian",
+            "state": "obviously Mississippi ",
+            "priority": 3,
+            "description": "<p></p>",
+            "color_hex": "#ffff65",
+            "secondary_color_hex": "#ffffef",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/ron-paul-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": null,
+            "candidate_score": 0.1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 18,
+        "fields": {
+            "first_name": "Gary",
+            "last_name": "Johnson",
+            "election": 3,
+            "party": "Libertarian",
+            "state": "New Mexico",
+            "priority": 3,
+            "description": "<p>While his Libertarian views make him non-competitive in 2012, Gary Johnson hopes to use the election as a springboard for his party and ideology. The success of Ron Paul in the Republican primaries suggests a potential market for Johnson's views, but he realistically will be fortunate to win more than 2% of the popular vote.</p>",
+            "color_hex": "#FFFF00",
+            "secondary_color_hex": "#FFFFC0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/gary-johnson-2012.jpg",
+            "electoral_victory_message": "<h3>It's a miracle! You have won the 2012 election.</h3> <p>Gary Johnson? Even the people who voted for you can't believe you won.</p> <p>You are the first third-party candidate to ever win the Presidency. Now go enact that Libertarian agenda!</p>",
+            "electoral_loss_message": "<h3>Sorry! You have lost the 2012 election.</h3> <p>But what did you expect? Your main goal was to get the Libertarian agenda out there and hope for a miracle.  The miracle never came.</p>",
+            "no_electoral_majority_message": "<h3>Sorry! You have lost the 2012 election.</h3> <p>No candidate achieved a majority of the electoral votes, marking the first time this has happened since 1824. However, this  was entirely irrelevant to your chances as a third-party candidate.</p> <p>Better luck next time.</p>",
+            "description_as_running_mate": "<p>After his own failed run for the Republican nomination, Gary Johnson has the inside track on the Libertarian nomination. He also has proven experience as New Mexico's Governor.</p><p>By selecting Johnson, Ron Paul could avoid the splintering of his support to the Libertarian Party. He could also make an appeal to the socially liberal segment of the small government movement, insofar as Johnson is known to be pro-choice and independent of the religious right.</p>",
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 19,
+        "fields": {
+            "first_name": "Anna Jewel",
+            "last_name": "Revies",
+            "election": 3,
+            "party": "Reform",
+            "state": "obviously Mississippi ",
+            "priority": 4,
+            "description": "<p>Stein will most likely feature as a footnote in the 2012 election, though she could draw support from Obama if he veers too close to the political center.</p>",
+            "color_hex": "#e0b1ef",
+            "secondary_color_hex": "#fbf7fd",
+            "is_active": 0,
+            "image_url": null,
+            "electoral_victory_message": "<h3>Wow! You have won the election.</h3><p>This has to rank as one of the biggest upsets in political history. Prepare to implement your radically progressive agenda in the United States of America!</p>",
+            "electoral_loss_message": "<h3>Sorry, you have lost.</h3><p>This was about what everyone expected. Good job. Good effort.</p>",
+            "no_electoral_majority_message": "<h3>Sorry, you have lost.</h3><p>This was about what everyone expected. Good job. Good effort.</p>",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 27,
+        "fields": {
+            "first_name": "Newt",
+            "last_name": "Gingrich",
+            "election": 3,
+            "party": "Republican",
+            "state": "Georgia",
+            "priority": 5,
+            "description": "<p>ALTERNATE SCENARIO</p><p>After an upset in the Republican nomination battle, Newt Gingrich heads into the general election with strong support from fiscal and social conservatives. Better known for his House leadership in the 1990s, he must find a way to regain popularity and relevance, and to convince American voters that he can address their economic concerns more effectively than Obama.</p>",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/newt-gingrich-2012.jpg",
+            "electoral_victory_message": "<h3>Congratulations</h3>",
+            "electoral_loss_message": "<h3>Better luck next time</h3>",
+            "no_electoral_majority_message": "<h3>Interesting</h3>",
+            "description_as_running_mate": "<p>After competing as rivals for the Republican nomination, a Rick Santorum and Newt Gingrich ticket would effectively act as a compromise between those camps and consolidate their support and campaign resources.</p><p>After both candidates spent months making the case that Romney was too moderate, their joining of forces in the general election leaves little doubt as to the tone they intend to strike.</p>",
+            "candidate_score": 0.12,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 29,
+        "fields": {
+            "first_name": "Rick",
+            "last_name": "Santorum",
+            "election": 3,
+            "party": "Republican",
+            "state": "Pennsylvania",
+            "priority": 6,
+            "description": "<p>ALTERNATE SCENARIO</p><p>After an upset in the Republican nomination battle, Rick Santorum heads into the general election with staunch support from social conservatives. He also has several years of experience as a U.S. Senator.</p><p>Santorum's challenge will be the unite the business wing of the Republicans after defeating their preferred candidate, and to offer something to swing voters in the electorate at large.</p>",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/rick-santorum-2012.jpg",
+            "electoral_victory_message": "<h3>Congratulations!</h3>",
+            "electoral_loss_message": "<h3>oops</h3>",
+            "no_electoral_majority_message": "<h3>hmm</h3>",
+            "description_as_running_mate": "<p>After competing as rivals for the Republican nomination, a Rick Santorum and Newt Gingrich ticket would effectively act as a compromise between those camps and consolidate their support and campaign resources.</p><p>After both candidates spent months making the case that Romney was too moderate, their joining of forces in the general election leaves little doubt as to the tone they intend to strike.</p>",
+            "candidate_score": 0.08,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 30,
+        "fields": {
+            "first_name": "Mississippi Democratic",
+            "last_name": "Party",
+            "election": 3,
+            "party": "Democratic",
+            "state": "Statewide",
+            "priority": 7,
+            "description": "<p>V.P. </p>",
+            "color_hex": "#1ac1dd",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 0,
+            "image_url": "https://i.postimg.cc/V6hp4k1p/gene-taylor-vp.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>By 2010, being a Democrat in Mississippi, along with the rest of the Deep South, is far harder than it used to be. While the black-majority Delta continues to be reliably supportive of the Democrats, the white-majority eastern half of the state has become reliably Republican in all elections but House elections. With the election of Barack Obama, the Grand Old Party is hoping to finally gain these rural southern seats, all of which voted heavily for John McCain in the 2008 election.</p><p>The Mississippi Democratic Party can offer Taylor and, up north, Travis Childers their help and money, but this time, those cannot help them cruise to an easy victory. If anything, the capital “(D)” next to his name on the ballot will be Taylor’s biggest liability in this campaign.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 31,
+        "fields": {
+            "first_name": "Paul",
+            "last_name": "Ryan",
+            "election": 3,
+            "party": "Republican",
+            "state": "Wisconsin",
+            "priority": 8,
+            "description": "<p>V.P.</p>",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/paul-ryan-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>Paul Ryan has gained national attention with his work on the federal budget as a Congressman from Wisconsin. His advocacy for deficit reduction appeals to a wide range of moderate conservatives, and his home state of Wisconsin promises to be a close call on election night.</p><p>On the other hand, Ryan has only served as a Congressman and has little experience running in a national or even a statewide election.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 32,
+        "fields": {
+            "first_name": "Rob",
+            "last_name": "Portman",
+            "election": 3,
+            "party": "Republican",
+            "state": "Ohio",
+            "priority": 9,
+            "description": "n/a",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/rob-portman-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>As a Senator from Ohio and former cabinet member for George W. Bush, Rob Portman would bring insider experience to a Republican Administration. He has worked with a particular focus on fiscal and economic issues, where he has advocated for much conservative legislation.</p><p>Ohio is a must-win state for both candidates, and Portman's presence could be crucial to a Republican victory there.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 33,
+        "fields": {
+            "first_name": "Marco",
+            "last_name": "Rubio",
+            "election": 3,
+            "party": "Republican",
+            "state": "Florida",
+            "priority": 10,
+            "description": "n/a",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/marco-rubio-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>A recently elected Senator from Florida, Marco Rubio brings strong political connections from that state. As a member of the Cuban-American community, he could help blunt the charge that Romney is indifferent to the rapidly-growing Hispanic community.</p><p>Rubio is also considered more conservative than some of Romney's other options, and is on good terms with the Tea Party movement. Florida is another must-win state for the Republicans in 2012.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 34,
+        "fields": {
+            "first_name": "Hillary",
+            "last_name": "Clinton",
+            "election": 3,
+            "party": "Democrat",
+            "state": "New York",
+            "priority": 11,
+            "description": "n/a",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/hillary-clinton-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>Hillary Clinton would be a change for Obama if he chose her as his running mate. Her current home state is New York, though she lived in Arkansas for many years. Her husband is former President Bill Clinton.</p><p>Clinton has served as Secretary of State since 2009 and won high praise for her performance, and she would bring added star power to Obama's reelection bid. The risks include offending Joe Biden as well as making Obama appear indecisive to some voters.</p>",
+            "candidate_score": 0,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 37,
+        "fields": {
+            "first_name": "Tim",
+            "last_name": "Pawlenty",
+            "election": 3,
+            "party": "Republican",
+            "state": "Minnesota",
+            "priority": 12,
+            "description": "n/a",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/tim-pawlenty-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>Tim Pawlenty served as the Governor of Minnesota for eight years and briefly sought the Republican nomination in 2011. He brings a reputation as a moderate and a strong manager, and could help burnish Romney's credentials in the upper Midwest.</p><p>However, if Romney wants to unite the conservative base of his party, Pawlenty may not be the best choice.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 38,
+        "fields": {
+            "first_name": "James P.",
+            "last_name": "Gray",
+            "election": 3,
+            "party": "Libertarian",
+            "state": "California",
+            "priority": 13,
+            "description": "n/a",
+            "color_hex": "#FFFF00",
+            "secondary_color_hex": "#FFFFC0",
+            "is_active": 0,
+            "image_url": null,
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": null,
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 39,
+        "fields": {
+            "first_name": "Cheri",
+            "last_name": "Honkala",
+            "election": 3,
+            "party": "Green",
+            "state": "Pennsylvania",
+            "priority": 14,
+            "description": "n/a",
+            "color_hex": "#00C100",
+            "secondary_color_hex": "#A1FFA1",
+            "is_active": 0,
+            "image_url": null,
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": null,
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 40,
+        "fields": {
+            "first_name": "Mike",
+            "last_name": "Huckabee",
+            "election": 3,
+            "party": "Republican",
+            "state": "Arkansas",
+            "priority": 15,
+            "description": "n/a",
+            "color_hex": "#FF0000",
+            "secondary_color_hex": "#FFA0A0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/mike-huckabee-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>As the former Governor of Arkansas and a 2008 Presidential candidate, Mike Huckabee is well known nationally, and contains impeccable credentials as a social and religious conservative. He has also spent several years in the media spotlight and is a comfortable public speaker and debater.</p><p>The risk with Huckabee is his potential to turn off moderate voters in swing states with religious pronouncements.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 41,
+        "fields": {
+            "first_name": "Andrew",
+            "last_name": "Napolitano",
+            "election": 3,
+            "party": "Independent",
+            "state": "New Jersey",
+            "priority": 16,
+            "description": "n/a",
+            "color_hex": "#FFFF00",
+            "secondary_color_hex": "#FFFFC0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/andrew-napolitano-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>Andrew Napolitano is a former New Jersey judge, a writer, and political commentator from the libertarian end of the political spectrum.</p><p>As a running mate, Napolitano would bring proven eloquence and media-savvy, and would raise the profile of the Ron Paul campaign, particularly on cable news.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 42,
+        "fields": {
+            "first_name": "Dennis",
+            "last_name": "Kucinich",
+            "election": 3,
+            "party": "Democrat",
+            "state": "Ohio",
+            "priority": 17,
+            "description": "n/a",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": "#90C0FF",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/dennis-kucinich-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>Dennis Kucinich is a former Congressman from Ohio, and also served as the mayor of Cleveland for two years in the 1970s.</p><p>Since Kucinich is a proponent of many left-wing views on economics, he could be a bridge candidate for Paul to draw protest votes from both the far left and right of the political spectrum. Paul could certainly use Kucinich to emphasize his anti-war, anti-DEA, and anti-Federal Reserve views as a common cause amongst both of these groups.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 43,
+        "fields": {
+            "first_name": "Rand",
+            "last_name": "Paul",
+            "election": 3,
+            "party": "Republican",
+            "state": "Kentucky",
+            "priority": 18,
+            "description": "n/a",
+            "color_hex": "#FFFF00",
+            "secondary_color_hex": "#FFFFC0",
+            "is_active": 0,
+            "image_url": "https://thecampaigntrail.net/static/images/rand-paul-2012.jpg",
+            "electoral_victory_message": "n/a",
+            "electoral_loss_message": "n/a",
+            "no_electoral_majority_message": "n/a",
+            "description_as_running_mate": "<p>As a sitting U.S. Senator and son of Ron Paul, Rand Paul would make a natural running mate in many ways. He would immediately bring name recognition and political experience to an independent run by the elder Paul.</p><p>In reality though, it's unclear if Rand Paul would want to take on this role, as it would alienate him from the Republican Party and make a successful run for him in 2016 almost impossible.</p>",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    }
+];
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 7,
+        "fields": {
+            "candidate": 18,
+            "running_mate": 38
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 8,
+        "fields": {
+            "candidate": 19,
+            "running_mate": 39
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 1,
+        "fields": {
+            "candidate": 16,
+            "running_mate": 30
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 3,
+        "fields": {
+            "candidate": 17,
+            "running_mate": 31
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 18,
+        "fields": {
+            "candidate": 36,
+            "running_mate": 18
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 13,
+        "fields": {
+            "candidate": 29,
+            "running_mate": 27
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 12,
+        "fields": {
+            "candidate": 27,
+            "running_mate": 29
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 15,
+        "fields": {
+            "candidate": 29,
+            "running_mate": 40
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 9,
+        "fields": {
+            "candidate": 27,
+            "running_mate": 33
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 10,
+        "fields": {
+            "candidate": 27,
+            "running_mate": 40
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 20,
+        "fields": {
+            "candidate": 36,
+            "running_mate": 42
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 19,
+        "fields": {
+            "candidate": 36,
+            "running_mate": 41
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 16,
+        "fields": {
+            "candidate": 29,
+            "running_mate": 33
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 17,
+        "fields": {
+            "candidate": 29,
+            "running_mate": 31
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 11,
+        "fields": {
+            "candidate": 27,
+            "running_mate": 31
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 4,
+        "fields": {
+            "candidate": 17,
+            "running_mate": 32
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 5,
+        "fields": {
+            "candidate": 17,
+            "running_mate": 33
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 6,
+        "fields": {
+            "candidate": 17,
+            "running_mate": 37
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 21,
+        "fields": {
+            "candidate": 36,
+            "running_mate": 43
+        }
+    }
+];
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 3,
+        "candidates": [
+            16,
+            17,
+            36,
+            19,
+            34
+        ]
+    }
+];
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 3,
+        "candidates": [
+            16,
+            17,
+            36,
+            19,
+            34
+        ]
+    }
+];
+
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#628dad",
+    "header_text_color": "#ffffff",
+    "description_background_color": "#eef5f9",
+    "description_text_color": "#000000",
+    "main_color": "#efd8b5",
+    "secondary_color": "#a3c6de",
+    "secondary_hover_color": "#8dacc3",
+    "scrollbar_color": "#a3c6de #e6f0f6",
+    "scrollbar_width": "auto",
+    "image_border": "4px solid #111827",
+    "ui_text_color": "#111827"
+};
+
+jet_data = {
+    "headerColor": "#76AACE",
+    "headerTextColor": "#ffffff",
+    "windowColor": "#EFD8B5",
+    "containerColor": "#D6E4DA",
+    "innerWindowColor": "#EFD8B5",
+    "innerWindowTextColor": "#000000",
+    "descriptionWindowColor": "#f8f8f8",
+    "descriptionWindowTextColor": "#000000",
+    "startButtonColor": "#EFD8B5",
+    "bannerImageUrl": "https://www.newcampaigntrail.com/static/images/banner_classic.png",
+    "backgroundImageUrl": "https://www.jetsimon.com/public/static/images/background.jpg",
+    "gameTitle": "THE CAMPAIGN TRAIL",
+    "customQuote": "",
+    "quoteTextColor": "#ffffff",
+    "endingTextColor": "#000000",
+    "modBoxTheme": {
+        "header_color": "#628dad",
+        "header_text_color": "#ffffff",
+        "header_image_url": "",
+        "header_text_shadow": "",
+        "header_font": "",
+        "header_margin": "",
+        "description_background_color": "#eef5f9",
+        "description_text_color": "#000000",
+        "main_color": "#efd8b5",
+        "secondary_color": "#a3c6de",
+        "secondary_hover_color": "#8dacc3",
+        "scrollbar_color": "#a3c6de #e6f0f6",
+        "scrollbar_width": "auto",
+        "image_border": "4px solid #111827",
+        "election_image_display": "",
+        "ui_text_color": "#111827"
+    }
+};
+
+//#startcode
+function applyTheme(theme) {
+    const gameHeader = document.querySelector(".game_header");
+    if (gameHeader && theme.coloring_title) {
+        gameHeader.style.backgroundColor = theme.coloring_title;
+    }
+
+    const gameWindow = document.getElementById("game_window");
+    if (gameWindow && theme.coloring_window) {
+        gameWindow.style.backgroundColor = theme.coloring_window;
+    }
+
+    const container = document.querySelector(".container");
+    if (container && theme.coloring_container) {
+        container.style.backgroundColor = theme.coloring_container;
+    }
+
+    const headerImg = document.getElementById("header");
+    if (headerImg && theme.header_image) {
+        headerImg.src = theme.header_image;
+    }
+
+    if (theme.body_background) {
+        document.body.style.backgroundImage = `url("${theme.body_background}")`;
+        document.body.style.backgroundSize = "cover";
+        document.body.style.backgroundAttachment = "fixed";
+    }
+
+    const style = document.createElement("style");
+    style.textContent = `
+      #results_container { color: #000000; }
+      #wittyquote { color: #ffffff; }
+      .game_header h2 { color: #ffffff; }
+      .inner_window_w_desc { background-color: #EFD8B5 !important; color: #000000; }
+      .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #f8f8f8 !important; color: #000000; }
+      .campaign_trail_start_emphasis { background-color: #EFD8B5 !important; }
+    `;
+    document.head.appendChild(style);
+}
+
+
+
+const theme = nct_stuff.themes[nct_stuff.selectedTheme];
+
+// define / override theme values
+theme.coloring_title     = "#76AACE";
+theme.coloring_window    = "#EFD8B5";
+theme.coloring_container = "#D6E4DA";
+theme.header_image = "https://www.newcampaigntrail.com/static/images/banner_classic.png";
+theme.body_background = "https://www.jetsimon.com/public/static/images/background.jpg";
+
+applyTheme(theme);
+//#endcode
