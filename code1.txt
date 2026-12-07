@@ -67,8 +67,8 @@ campaignTrail_temp.candidate_json = [
             "state": "Illinois",
             "priority": 1,
             "description": "<p>Gary Eugene “Gene” Taylor has represented the Mississippi Gulf Coast for over 20 years now, and in that time, he has made a career out of not acting much like a Democrat. He opposes the stimulus. He opposes Obama’s healthcare proposal. He’s as comfortable with the NRA as he is uncomfortable with his party’s leadership.</p><p>But Taylor’s conservatism may not be enough this year. He is running for an eleventh term in a district that voted heavily for McCain, and Republicans have seized on his vote for Nancy Pelosi as Speaker. With a Republican wave building nationally, can twenty years of independence from his party and a Blue Dog record carry him through one more election? </p>",
-            "color_hex": "#1ac1dd",
-            "secondary_color_hex": "#e8f8fb",
+            "color_hex": "#67b7e3",
+            "secondary_color_hex": "#f0f6fc",
             "is_active": 1,
             "image_url": "https://i.postimg.cc/mZnY8FMR/gene-taylor.jpg",
             "electoral_victory_message": "<h3>Congratulations! You have won the 2012 election.</h3><p>In spite of a hard-fought challenge from Mitt Romney, you have held on to the Presidency.</p><p>On the political front, it appears that your health care legislation that was passed in early 2010 will survive and go into effect. While the economy has not yet recovered as strongly as you hoped and promised, you will now have four more years to leave a strong legacy to your Democratic successor.</p>",
@@ -691,15 +691,15 @@ campaignTrail_temp.modBoxTheme = {
 };
 
 jet_data = {
-    "headerColor": "#76AACE",
+    "headerColor": "#67b7e3",
     "headerTextColor": "#ffffff",
-    "windowColor": "#EFD8B5",
-    "containerColor": "#D6E4DA",
-    "innerWindowColor": "#EFD8B5",
+    "windowColor": "#f3d9a4",
+    "containerColor": "#bfe8d4",
+    "innerWindowColor": "#f3d9a4",
     "innerWindowTextColor": "#000000",
     "descriptionWindowColor": "#f8f8f8",
     "descriptionWindowTextColor": "#000000",
-    "startButtonColor": "#EFD8B5",
+    "startButtonColor": "#f3d9a4",
     "bannerImageUrl": "https://www.newcampaigntrail.com/static/images/banner_classic.png",
     "backgroundImageUrl": "https://www.jetsimon.com/public/static/images/background.jpg",
     "gameTitle": "THE CAMPAIGN TRAIL",
@@ -759,9 +759,9 @@ function applyTheme(theme) {
       #results_container { color: #000000; }
       #wittyquote { color: #ffffff; }
       .game_header h2 { color: #ffffff; }
-      .inner_window_w_desc { background-color: #EFD8B5 !important; color: #000000; }
+      .inner_window_w_desc { background-color: #f3d9a4 !important; color: #000000; }
       .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #f8f8f8 !important; color: #000000; }
-      .campaign_trail_start_emphasis { background-color: #EFD8B5 !important; }
+      .campaign_trail_start_emphasis { background-color: #f3d9a4 !important; }
     `;
     document.head.appendChild(style);
 }
@@ -771,9 +771,9 @@ function applyTheme(theme) {
 const theme = nct_stuff.themes[nct_stuff.selectedTheme];
 
 // define / override theme values
-theme.coloring_title     = "#76AACE";
-theme.coloring_window    = "#EFD8B5";
-theme.coloring_container = "#D6E4DA";
+theme.coloring_title     = "#67b7e3";
+theme.coloring_window    = "#f3d9a4";
+theme.coloring_container = "#bfe8d4";
 theme.header_image = "https://www.newcampaigntrail.com/static/images/banner_classic.png";
 theme.body_background = "https://www.jetsimon.com/public/static/images/background.jpg";
 
