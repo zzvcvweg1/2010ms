@@ -700,8 +700,8 @@ jet_data = {
     "descriptionWindowColor": "#f8f8f8",
     "descriptionWindowTextColor": "#000000",
     "startButtonColor": "#f3d9a4",
-    "bannerImageUrl": "https://www.newcampaigntrail.com/static/images/banner_classic.png",
-    "backgroundImageUrl": "https://www.jetsimon.com/public/static/images/background.jpg",
+    "bannerImageUrl": "https://i.postimg.cc/WbpS6gq8/aimage.png",
+    "backgroundImageUrl": "https://i.postimg.cc/b8nXJhRG/genius-ms-2010.jpg",
     "gameTitle": "THE CAMPAIGN TRAIL",
     "customQuote": "",
     "quoteTextColor": "#ffffff",
@@ -774,8 +774,8 @@ const theme = nct_stuff.themes[nct_stuff.selectedTheme];
 theme.coloring_title     = "#67b7e3";
 theme.coloring_window    = "#f3d9a4";
 theme.coloring_container = "#bfe8d4";
-theme.header_image = "https://www.newcampaigntrail.com/static/images/banner_classic.png";
-theme.body_background = "https://www.jetsimon.com/public/static/images/background.jpg";
+theme.header_image = "https://i.postimg.cc/WbpS6gq8/aimage.png";
+theme.body_background = "https://i.postimg.cc/b8nXJhRG/genius-ms-2010.jpg";
 
 applyTheme(theme);
 //#endcode
