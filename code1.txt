@@ -48,7 +48,7 @@ campaignTrail_temp.global_parameter_json = [
             "issue_stance_6_max": 0.71,
             "global_variance": 0.0075,
             "state_variance": 0.005,
-            "question_count": 25,
+            "question_count": 17,
             "default_map_color_hex": "#C9C9C9",
             "no_state_map_color_hex": "#999999"
         }
@@ -71,8 +71,8 @@ campaignTrail_temp.candidate_json = [
             "secondary_color_hex": "#f0f6fc",
             "is_active": 1,
             "image_url": "https://i.postimg.cc/mZnY8FMR/gene-taylor.jpg",
-            "electoral_victory_message": "<h3>Congratulations! You have won the election in Mississippi’s 4th congressional district.</h3><p>You have received the most votes in the district and will serve in the next Congress.</p>",
-            "electoral_loss_message": "<h3>Sorry! You have lost the election in Mississippi’s 4th congressional district.</h3><p>Your opponent has received more votes across the district.</p>",
+            "electoral_victory_message": "<h3>Congrats, you have survived the 2010 midterms!</h3><p>What an awful night that turned out to be. Democrats lost 6 seats in the Senate and a staggering 66 in the House! It seems the voters have staunchly rejected the policies of Washington and of the president. So many of your colleagues have lost their seats, many of them your Blue Dog friends. Thankfully, you were not among them.</p><p>Whether it was thanks to your voting record or a smart campaign against Palazzo, you have managed to survive this disaster of a midterm and will live for another term. Despite the celebrations with your family and friends, you can’t help but think about the future.</p><p>You can only hope you can win another term in 2012, while Obama will surely lose. There are already talks about a revolt against Pelosi come the next Speaker vote. But oh well, that’s 2 years from now.</p><p>For the moment, I think you’ve earned some good rest.</p>",
+            "electoral_loss_message": "<h3>Sorry, you have not survived the 2010 midterms.</h3><p>I suppose it was always going to be like this, considering the results nationwide. Candidates in the House who won by upwards of 35 points just two years ago have now lost by, in many cases, double digits. You, unfortunately, have joined many of your Blue Dog colleagues after having spent 20 years representing the Mississippi Gulf Coast.</p><p>As you take the stage at the Island View Casino Resort to address your supporters and concede the race, you hope you can make a return eventually. Whether you’ll return in 2014 after Obama surely loses, or if you’ll switch parties and try to primary Palazzo, only time will tell.</p><p>For now, however, it’s best to spend some quality time with your friends and family; you have certainly earned it.</p>",
             "no_electoral_majority_message": "<h3>The election is tied.</h3><p>The two leading candidates have received the same number of votes.</p>",
             "description_as_running_mate": null,
             "candidate_score": 1,
