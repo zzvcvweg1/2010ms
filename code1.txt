@@ -971,7 +971,7 @@ function setupMusicPlayer() {
   const style = document.createElement("style");
   style.textContent = `
     #player {
-      border: 3px solid #8586c0;
+      border: 3px solid #F8F8F8;
       display: flex;
       flex-direction: row;
       height: 191px;
