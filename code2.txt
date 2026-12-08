@@ -2578,7 +2578,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 2010072,
             "candidate": 16,
             "affected_candidate": 17,
-            "global_multiplier": -0.00975
+            "global_multiplier": -0.01975
         }
     },
     {
