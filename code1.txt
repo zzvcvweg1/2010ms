@@ -321,14 +321,84 @@ function applyTheme(theme) {
 
     const style = document.createElement("style");
     style.textContent = `
-      #results_container { color: #000000; }
-      #map_container { background: #f8f8f8; overflow: hidden; }
-      #ev_est { display: none; }
-      #wittyquote { color: #ffffff; }
+      #game_window {
+        background: linear-gradient(to bottom, #f3d9a4 15%, #f0d6a1 60%, #ecd09a 100%) !important;
+        color: #111827;
+      }
+      .container {
+        background-image: linear-gradient(to bottom, #bfe8d4, #b3deca);
+      }
+      .game_header, .container, #game_window, .content_single, .footer, .footer hr {
+        border-color: #f8f8f8;
+      }
+      .game_header {
+        background-color: #67b7e3;
+        background-image: linear-gradient(to bottom, #67b7e3, #5ba9d4);
+      }
       .game_header h2 { color: #ffffff; }
+      #state_info h3, #overall_result h3, #state_result h3,
+      .overlay_window h3, .inner_window_question h3, #game_window .title_h3 {
+        background-color: #a3c6de !important;
+        background-image: linear-gradient(to bottom, #b5d3e6, #a3c6de) !important;
+        color: #111827 !important;
+        border-color: #8dacc3;
+      }
+      .inner_window_question h3 {
+        margin-top: .1em;
+      }
+      .inner_window_question {
+        accent-color: #628dad;
+        color: #111827;
+      }
+      #overall_result_container, #state_result_container, #menu_container {
+        background-color: #f3d9a4 !important;
+        background-image: linear-gradient(to bottom, #f3d9a4, #efd8b5) !important;
+        color: #111827;
+        border-color: #c6b48d;
+      }
+      #state_info, #overall_result, #state_result {
+        color: #111827;
+      }
+      #map_container {
+        background: #f8f8f8;
+        border-radius: 1px;
+        box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.08), 0 0 0 2px rgba(0, 0, 0, 0.04);
+        overflow: hidden;
+      }
+      #ev_est { display: none; }
+      #results_container, #final_results_description { color: #000000; }
+      #game_window .final_results_table th, #overall_election_details th, #state_result_data_summary th {
+        background-color: #e6f0f6;
+        color: #111827;
+        border-color: #a3c6de;
+      }
+      #wittyquote { color: #ffffff; }
       .inner_window_w_desc { background-color: #f3d9a4 !important; color: #000000; }
       .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #f8f8f8 !important; color: #000000; }
-      .campaign_trail_start_emphasis { background-color: #f3d9a4 !important; }
+      .inner_window_sign_display {
+        background-color: #f8f8f8;
+        background-image: linear-gradient(to bottom, #fafafa, #f5f5f5);
+        border-color: #a3c6de;
+      }
+      .campaign_trail_start_emphasis {
+        background-color: #f3d9a4 !important;
+        background-image: linear-gradient(to bottom, #f3d9a4, #efd8b5);
+      }
+      .overlay_window { height: auto; }
+      #visit_window button, #election_night_window button, #new_game_window button, #feedback_window button {
+        margin: .5em 0;
+      }
+      .footer {
+        border-width: .375em 0 .1em;
+        padding: .5em;
+        margin-bottom: 1em;
+        border-style: double none solid;
+      }
+      .footer hr { display: none; }
+      #game_window a, .overlay_window a { color: #315e7d; }
+      #game_window, .overlay_window {
+        scrollbar-color: #a3c6de #e6f0f6;
+      }
     `;
     document.head.appendChild(style);
 }
