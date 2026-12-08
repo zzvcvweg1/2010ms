@@ -93,7 +93,7 @@ campaignTrail_temp.candidate_json = [
             "color_hex": "#f73233",
             "secondary_color_hex": "#feeaea",
             "is_active": 0,
-            "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Steven_Palazzo%2C_Official_Portrait%2C_112th_Congress_%28cropped%29.jpg",
+            "image_url": "https://i.postimg.cc/PrRXsjHm/steven-palazzo.jpg",
             "electoral_victory_message": "<h3>Congratulations! You have won the election in Mississippi’s 4th congressional district.</h3><p>You have received the most votes in the district and will serve in the next Congress.</p>",
             "electoral_loss_message": "<h3>Sorry! You have lost the election in Mississippi’s 4th congressional district.</h3><p>Your opponent has received more votes across the district.</p>",
             "no_electoral_majority_message": "<h3>The election is tied.</h3><p>The two leading candidates have received the same number of votes.</p>",
