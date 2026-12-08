@@ -976,15 +976,8 @@ function setupMusicPlayer() {
       flex-direction: row;
       height: 191px;
       background:
-          linear-gradient(
-              135deg,
-              rgba(255,255,255,.95),
-              rgba(250,252,255,.88),
-              rgba(240,246,254,.65),
-              rgba(248,251,255,.82),
-              rgba(255,255,255,.95)
-          )/*,
-          url("${ASSETS.bg}")*/;
+          url("${ASSETS.bg}") center / 100% 100% no-repeat,
+          linear-gradient(128deg, #f4f7fb 0%, #dce6ed 30%, #9cb4c7 53%, #f2f6fa 100%);
       box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 2px 8px rgba(0,0,0,.18);
       font-family: sans-serif;
     }
