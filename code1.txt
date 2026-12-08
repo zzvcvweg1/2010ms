@@ -417,7 +417,7 @@ theme.body_background = "https://i.postimg.cc/b8nXJhRG/genius-ms-2010.jpg";
 applyTheme(theme);
 
 HistName = ["Steven Palazzo", "Gene Taylor", "Tim Hampton", "Anna Jewel Revies"];
-HistHexcolour = ["#f73233", "#67b7e3", "#ffff65", "#e0b1ef"];
+HistHexcolour = ["#f73233", "#67b7e3", "#F2C14E", "#B784E3"];
 HistEV = [9, 6, 0, 0];
 HistPV = ["105,613", "95,243", "1,741", "787"];
 HistPVP = ["51.93%", "46.83%", "0.86%", "0.39%"];
