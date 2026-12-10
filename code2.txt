@@ -10,14 +10,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 201002,
         "fields": {
-            "description": "(January 28th, 2009) Now that <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"You wish McCain had won instead. This guy is too young, too ambitious.\">Barack Obama</span> has been inaugurated, he and the Washington Democrats hope to pass the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"American Recovery and Reinvestment Act of 2009.\">ARRA</span>, meant to pull the country out of the worst recession in decades. You were never one to support what you perceive as massive spending bills and adding hundreds of billions to the national debt; however, perhaps this sort of economic crisis has changed your mind?"
+            "description": "(January 28th, 2009) Now that <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"You wish McCain had won instead. This guy is too young, too ambitious.\">Barack Obama</span> has been inaugurated, he and the Washington Democrats hope to pass the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The American Recovery and Reinvestment Act of 2009; Obama's $787 billion stimulus. It's a mix of tax cuts, state aid and spending on roads and other projects, all meant to get people working again. Critics say Washington is spending money it doesn't have, and that nobody will ever see the jobs.\">ARRA</span>, meant to pull the country out of the worst recession in decades. You were never one to support what you perceive as massive spending bills and adding hundreds of billions to <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Over $13 trillion that the country owes. You've been saying it's a problem for years, but nobody listens.\">the national debt</span>; however, perhaps this sort of economic crisis has changed your mind?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 201003,
         "fields": {
-            "description": "(May 15th, 2009) As the term of President Obama continues, it is becoming clear that the president is not compromising on his ambitious agenda. First, the ARRA, then the failed EFCA, and now the president wants Democrats to pass the ACES, despite sharp opposition from not just Republicans, but now the majority of the Blue Dogs as well. Will you join this revolt to stop the climate bill?"
+            "description": "(May 15th, 2009) As the term of President Obama continues, it is becoming clear that the president is not compromising on his ambitious agenda. First, the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The American Recovery and Reinvestment Act of 2009; Obama's $787 billion stimulus. It's a mix of tax cuts, state aid and spending on roads and other projects, all meant to get people working again. Critics say Washington is spending money it doesn't have, and that nobody will ever see the jobs.\">ARRA</span>, then the failed <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Employee Free Choice Act; The union-backed bill that would have let workers form a union by signing cards, with no secret ballot vote. Business groups and conservatives fought it hard, and it died without ever coming up for a vote.\">EFCA</span>, and now the president wants Democrats to pass the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"American Clean Energy and Security Act; A big climate bill, known as “cap and trade”. It's meant to cut greenhouse gases by making them cost money. Critics say it just makes everything cost more, from gas to electricity.\">ACES</span>, despite sharp opposition from not just Republicans, but now the majority of the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The last real Democrats from the South, not like those moderate posers.\">Blue Dogs</span> as well. Will you join this revolt to stop the climate bill?"
         }
     },
     {
@@ -31,14 +31,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 201005,
         "fields": {
-            "description": "(Summer 2009) Another issue that has been blown into much bigger resonance than a year ago is guns. Liberal Democrats, with support from the President, have tried several times to introduce legislation to restrict the sale and use of firearms, as well as to close the gun show loophole. One great example was the Gun Show Loophole Closing Act of 2009, which was introduced back in May but ultimately failed to be brought to the floor of either chamber. What do you think of these attempts, and what is your overall opinion on guns?"
+            "description": "(Summer 2009) Another issue that has been blown into much bigger resonance than a year ago is guns. Liberal Democrats, with support from the President, have tried several times to introduce legislation to restrict the sale and use of firearms, as well as to close the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Private sellers at gun shows don't have to run background checks. Democrats want to change that, but gun owners want them to leave it alone.\">gun show loophole</span>. One great example was the Gun Show Loophole Closing Act of 2009, which was introduced back in May but ultimately failed to be brought to the floor of either chamber. What do you think of these attempts, and what is your overall opinion on guns?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 201006,
         "fields": {
-            "description": "(November 7th, 2009) Well, here it is. Obama’s signature “Affordable Care Act”, introduced back in September, is up to a House vote tonight. The bill is opposed by universally all republicans, as well as all Blue Dogs. There is the Stupak-Pitts Amendment, which would prohibit any funding from the bill for abortions, up to a vote as well. How shall you vote on the ACA? Your career is certainly on the line with this one."
+            "description": "(November 7th, 2009) Well, here it is. Obama’s signature “<span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Obama's healthcare bill, which critics call “Obamacare”. Almost everyone will have to carry insurance, insurers won’t be able to turn people down for being sick, and the government will help pay for it. Conservatives call it a government takeover of healthcare.\">Affordable Care Act</span>”, introduced back in September, is up to a House vote tonight. The bill is opposed by universally all republicans, as well as all <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The last real Democrats from the South, not like those moderate posers.\">Blue Dogs</span>. There is the Stupak-Pitts Amendment, which would prohibit any funding from the bill for abortions, up to a vote as well. How shall you vote on the ACA? Your career is certainly on the line with this one."
         }
     },
     {
@@ -59,7 +59,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 201009,
         "fields": {
-            "description": "(March 21st, 2010) Well, it is here. After months of negotiations and endless debates, the ACA is up for a final House vote. Will you vote the same way you did last time in November, or have you changed your mind? Your constituents await your vote on this."
+            "description": "(March 21st, 2010) Well, it is here. After months of negotiations and endless debates, the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Obama's healthcare bill, which critics call “Obamacare”. Almost everyone will have to carry insurance, insurers won’t be able to turn people down for being sick, and the government will help pay for it. Conservatives call it a government takeover of healthcare.\">ACA</span> is up for a final House vote. Will you vote the same way you did last time in November, or have you changed your mind? Your constituents await your vote on this."
         }
     },
     {
@@ -134,7 +134,7 @@ campaignTrail_temp.answers_json = [
         "pk": 2010012,
         "fields": {
             "question": 201001,
-            "description": "I will not. While I had been naively optimistic two years ago, it is now clear to me that the leadership of Democrats in Washington is out of touch with ordinary Americans, including <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"You love them, but can only hope they’ll still love you\">my constituents</span> in Mississippi. Therefore, I will simply vote “Present”."
+            "description": "I will not. While I had been naively optimistic two years ago, it is now clear to me that the leadership of Democrats in Washington is out of touch with ordinary Americans, including <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"You love them, but can only hope they still love you\">my constituents</span> in Mississippi. Therefore, I will simply vote “Present”."
         }
     },
     {
@@ -150,7 +150,7 @@ campaignTrail_temp.answers_json = [
         "pk": 2010022,
         "fields": {
             "question": 201002,
-            "description": "Nay. While I appreciate the President’s efforts, I do not believe adding nearly $800 billion to the national debt is the way to fix the economy. We need to focus on helping future generations by cutting taxes, reducing our deficit, and minimizing regulations, among other things."
+            "description": "Nay. While I appreciate the President’s efforts, I do not believe adding nearly $800 billion to <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Over $13 trillion that the country owes. You've been saying it's a problem for years, but nobody listens.\">the national debt</span> is the way to fix the economy. We need to focus on helping future generations by cutting taxes, reducing our deficit, and minimizing regulations, among other things."
         }
     },
     {
@@ -37948,7 +37948,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2010012,
             "candidate": 16,
-            "answer_feedback": "A surprise to many, especially in the party leadership. In the upcoming days, several Democrats, including your Blue Dog friends, tell you to not make the party look so divided, especially now when they have a trifecta. Pelosi herself is rather upset by your vote, refusing to floor some of your pork project bills in the next few days."
+            "answer_feedback": "A surprise to many, especially in the party leadership. In the upcoming days, several Democrats, including your <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The last real Democrats from the South, not like those moderate posers.\">Blue Dog</span> friends, tell you to not make the party look so divided, especially now when they have a trifecta. Pelosi herself is rather upset by your vote, refusing to floor some of your pork project bills in the next few days."
         }
     },
     {
@@ -37957,7 +37957,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2010021,
             "candidate": 16,
-            "answer_feedback": "Quite the change from you, to say the least. Obama, Pelosi, and the rest of the Democratic leadership appreciate your vote, as the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"American Recovery and Reinvestment Act of 2009.\">ARRA</span> passes with 245 votes, and later in February, the final compromise vote passes with 247.<br><br>Your constituents, however? Not so much. Republicans are quick to start attacking you as a rubber stamp for Washington."
+            "answer_feedback": "Quite the change from you, to say the least. Obama, Pelosi, and the rest of the Democratic leadership appreciate your vote, as the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The American Recovery and Reinvestment Act of 2009; Obama's $787 billion stimulus. It's a mix of tax cuts, state aid and spending on roads and other projects, all meant to get people working again. Critics say Washington is spending money it doesn't have, and that nobody will ever see the jobs.\">ARRA</span> passes with 245 votes, and later in February, the final compromise vote passes with 247.<br><br>Your constituents, however? Not so much. Republicans are quick to start attacking you as a rubber stamp for Washington."
         }
     },
     {
@@ -37966,7 +37966,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2010022,
             "candidate": 16,
-            "answer_feedback": "This was to be expected, even if most other Blue Dogs vote aye. The <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"American Recovery and Reinvestment Act of 2009.\">ARRA</span> still easily passes with 244 votes, 246 on the final compromise version two weeks later in February. Nevertheless, the Democratic establishment is disappointed with you. Thankfully, your constituents aren’t."
+            "answer_feedback": "This was to be expected, even if most other <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The last real Democrats from the South, not like those moderate posers.\">Blue Dogs</span> vote aye. The <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The American Recovery and Reinvestment Act of 2009; Obama's $787 billion stimulus. It's a mix of tax cuts, state aid and spending on roads and other projects, all meant to get people working again. Critics say Washington is spending money it doesn't have, and that nobody will ever see the jobs.\">ARRA</span> still easily passes with 244 votes, 246 on the final compromise version two weeks later in February. Nevertheless, the Democratic establishment is disappointed with you. Thankfully, your constituents aren’t."
         }
     },
     {
@@ -38065,7 +38065,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2010061,
             "candidate": 16,
-            "answer_feedback": "Sadly, the ACA still ends up passing by a narrow 220-to-215 majority. The president ends up signing it into law in March of the next year. However, your constituents are glad you opposed it, as the GOP loses yet another opportunity to attack you."
+            "answer_feedback": "Sadly, the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Obama's healthcare bill, which critics call “Obamacare”. Almost everyone will have to carry insurance, insurers won’t be able to turn people down for being sick, and the government will help pay for it. Conservatives call it a government takeover of healthcare.\">ACA</span> still ends up passing by a narrow 220-to-215 majority. The president ends up signing it into law in March of the next year. However, your constituents are glad you opposed it, as the GOP loses yet another opportunity to attack you."
         }
     },
     {
@@ -38074,7 +38074,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2010062,
             "candidate": 16,
-            "answer_feedback": "Well, you got what you wanted. The ACA passes narrowly, 221-to-214. Obama signs it into law just a few months later. You, however, are now blamed for its passing by your conservative voter base. Safe to say, re-election seems unlikely now."
+            "answer_feedback": "Well, you got what you wanted. The <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Obama's healthcare bill, which critics call “Obamacare”. Almost everyone will have to carry insurance, insurers won’t be able to turn people down for being sick, and the government will help pay for it. Conservatives call it a government takeover of healthcare.\">ACA</span> passes narrowly, 221-to-214. Obama signs it into law just a few months later. You, however, are now blamed for its passing by your conservative voter base. Safe to say, re-election seems unlikely now."
         }
     },
     {
@@ -38083,7 +38083,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2010063,
             "candidate": 16,
-            "answer_feedback": "Well, it does get added to the ACA on tonight's vote; however, the Senate ends up passing its own version of the ACA in December, and you end up voting nay on the final version of the bill in March of next year. While your support among pro-life groups is untouched, people are confused about why you’d ever support even the original version."
+            "answer_feedback": "Well, it does get added to the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Obama's healthcare bill, which critics call “Obamacare”. Almost everyone will have to carry insurance, insurers won’t be able to turn people down for being sick, and the government will help pay for it. Conservatives call it a government takeover of healthcare.\">ACA</span> on tonight's vote; however, the Senate ends up passing its own version of the ACA in December, and you end up voting nay on the final version of the bill in March of next year. While your support among pro-life groups is untouched, people are confused about why you’d ever support even the original version."
         }
     },
     {
@@ -38137,7 +38137,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2010092,
             "candidate": 16,
-            "answer_feedback": "The bill narrowly passes, 220 to 211. As the ACA becomes law two days later, Republicans begin instantly attacking you for your vote, and your district can’t help but agree with them."
+            "answer_feedback": "The bill narrowly passes, 220 to 211. As the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Obama's healthcare bill, which critics call “Obamacare”. Almost everyone will have to carry insurance, insurers won’t be able to turn people down for being sick, and the government will help pay for it. Conservatives call it a government takeover of healthcare.\">ACA</span> becomes law two days later, Republicans begin instantly attacking you for your vote, and your district can’t help but agree with them."
         }
     },
     {
@@ -38164,7 +38164,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2010103,
             "candidate": 16,
-            "answer_feedback": "A pretty average stance for a Blue Dog, although some voters were hoping for more."
+            "answer_feedback": "A pretty average stance for a <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The last real Democrats from the South, not like those moderate posers.\">Blue Dog</span>, although some voters were hoping for more."
         }
     },
     {
@@ -38209,7 +38209,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2010121,
             "candidate": 16,
-            "answer_feedback": "Usually this would work wonders, but… this year is different. Rural people’s trust in the Democrats is at an all-time low. In the eyes of many voters, Blue Dogs are not enough anymore. Instead, they want a total destruction of Obama’s agenda, and so your attack on Palazzo barely registers with them."
+            "answer_feedback": "Usually this would work wonders, but… this year is different. Rural people’s trust in the Democrats is at an all-time low. In the eyes of many voters, <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The last real Democrats from the South, not like those moderate posers.\">Blue Dogs</span> are not enough anymore. Instead, they want a total destruction of Obama’s agenda, and so your attack on Palazzo barely registers with them."
         }
     },
     {
