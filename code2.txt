@@ -38418,7 +38418,7 @@ const style_overwrite = document.createElement("style");
 style_overwrite.innerHTML = 
 `#campaign_sign {
   background-color: #67b7e3;
-  border-color: #0a1217;
+  border-color: #C6A46D;
 }`
 ;
 document.head.appendChild(style_overwrite);
